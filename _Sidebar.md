@@ -1,1 +1,1 @@
-[links](https://github.com/noahterickson/DigitalDash/wiki/links)
+[Links](https://github.com/noahterickson/DigitalDash/wiki/links)
