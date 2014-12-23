@@ -5,6 +5,7 @@
 Microcontroller Options
 
 * [AT90CAN](http://www.atmel.com/devices/at90can128.aspx)
+* [Arduino Uno](http://arduino.cc/en/Main/arduinoBoardUno)
 
 
 
@@ -16,6 +17,7 @@ Screen Options
 * [4D System](http://www.4dsystems.com.au/product/uLCD_43/)
 
 
-[4D System Arduino Library](https://github.com/4dsystems/Diablo16-Serial-Arduino-Library)
+4D Systems Resources
 
-[4D System Tutorials](http://www.4dsystems.com.au/appnotes)
+* [4D System Arduino Library](https://github.com/4dsystems/Diablo16-Serial-Arduino-Library)
+* [4D System Tutorials](http://www.4dsystems.com.au/appnotes)
