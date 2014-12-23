@@ -1,8 +1,10 @@
-[AT90CAN](http://www.atmel.com/devices/at90can128.aspx)
-
 [Viking Motorsports Github](https://github.com/podhrmic/VikingMotorsports)
 
 [Viking Motorsports](http://vms.groups.pdx.edu/)
+
+Microcontroller Options
+
+* [AT90CAN](http://www.atmel.com/devices/at90can128.aspx)
 
 
 
