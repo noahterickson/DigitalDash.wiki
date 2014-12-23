@@ -8,7 +8,7 @@
 
 Screen Options
 
-*[Earth LCD](http://store.earthlcd.com/ezLCD-313)
-*[New Haven](http://www.newhavendisplay.com/nhd320240wxcotfhvi041-wmounting-tabs-p-610.html?zenid=baspg0di6so5t84e5s6jdabrn4)
-*[Sun LCD](http://www.sunlcd.net/transflective-lcd-kit)
-*[4D System](http://www.4dsystems.com.au/products)
+* [Earth LCD](http://store.earthlcd.com/ezLCD-313)
+* [New Haven](http://www.newhavendisplay.com/nhd320240wxcotfhvi041-wmounting-tabs-p-610.html?zenid=baspg0di6so5t84e5s6jdabrn4)
+* [Sun LCD](http://www.sunlcd.net/transflective-lcd-kit)
+* [4D System](http://www.4dsystems.com.au/products)
