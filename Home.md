@@ -1,5 +1,13 @@
 Welcome to the DigitalDash wiki!
 
+Team Members:
+* Sean Koppenhofer
+* Chad Thueson
+* Rishal Dass
+* Jaime Rodriguez
+* Noah Erickson
+
+
 [Weekly Progress Report Submission](https://portlandstate.qualtrics.com/SE/?SID=SV_8cOtkftV3tFruTz)
 
 [Links](https://github.com/noahterickson/DigitalDash/wiki/Links)
