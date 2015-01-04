@@ -4,7 +4,7 @@
 
 [Past Meetings](https://github.com/noahterickson/DigitalDash/tree/master/Meetings)
 
-[Components](https://github.com/noahterickson/DigitalDash/wiki/components)
+[Components](https://github.com/noahterickson/DigitalDash/wiki/components-consideration)
 
 [Project Proposal](https://github.com/noahterickson/DigitalDash/blob/master/Proposal/DigitalDashProposal.pdf)
 
