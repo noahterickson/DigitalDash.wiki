@@ -2,7 +2,7 @@ The goal of the digital dashboard project is to remove the current LED indicator
 
 ![Proposed Dash](https://github.com/noahterickson/DigitalDash/blob/master/images/topbar.jpg)
 
-![Current LED Indicator](https://github.com/noahterickson/DigitalDash/blob/master/images/currentLED.jpg)
+![Current LED Indicator](https://github.com/noahterickson/DigitalDash/blob/master/images/currentLED.png)
 
 Team Members:
 * Sean Koppenhofer
