@@ -1,4 +1,4 @@
-Welcome to the DigitalDash wiki!
+![Logo](https://github.com/noahterickson/DigitalDash/blob/master/Documentation/topbar.jpg)
 
 Team Members:
 * Sean Koppenhofer
