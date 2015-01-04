@@ -4,5 +4,5 @@ Welcome to the DigitalDash wiki!
 
 [Links](https://github.com/noahterickson/DigitalDash/wiki/Links)
 
-[Project Proposal](https://github.com/noahterickson/DigitalDash/wiki/Project-Proposal)
+[Decision Matrix](https://docs.google.com/spreadsheets/d/1zFvfq5-HCTyFY4TGWhuWmpHy9YP-WWAvMm9hdjBfdNk/edit)
 
