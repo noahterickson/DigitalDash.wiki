@@ -1,3 +1,9 @@
 [Links](https://github.com/noahterickson/DigitalDash/wiki/links)
 
 [Past Meetings](https://github.com/noahterickson/DigitalDash/tree/master/Meetings)
+
+[Components](https://github.com/noahterickson/DigitalDash/wiki/components)
+
+[Project Proposal](https://github.com/noahterickson/DigitalDash/blob/master/Proposal/DigitalDashProposal.pdf)
+
+[Project Schedule](https://github.com/noahterickson/DigitalDash/blob/master/Schedule/DigitalDashSchedule.pdf)
