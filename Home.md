@@ -1,6 +1,6 @@
 The goal of the digital dashboard project is to remove the current LED indicator display for the Viking Motorsports Formula SAE electric car into a digital display. The digital display will be a waterproof unit containing a power supply, microcontroller and an LCD display.
 
-Proposed Design
+[Proposed Design](https://github.com/noahterickson/DigitalDash/blob/master/proposal/ProjectProposal.ppt)
 
 ![Proposed Dash](https://github.com/noahterickson/DigitalDash/blob/master/images/topbar.jpg)
 
