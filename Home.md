@@ -14,6 +14,3 @@ Team Members:
 * Rishal Dass
 * Jaime Rodriguez
 * Noah Erickson
-
-
-[Budget](https://github.com/noahterickson/DigitalDash/wiki/budget)
