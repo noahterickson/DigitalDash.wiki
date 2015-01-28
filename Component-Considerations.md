@@ -1,7 +1,7 @@
 Microcontroller Options
 
 * [AT90CAN](http://www.atmel.com/devices/at90can128.aspx)
-* [Arduino Uno](http://arduino.cc/en/Main/arduinoBoardUno)
+* [Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue)
 
 
 
