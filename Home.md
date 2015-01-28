@@ -10,10 +10,6 @@ Another motivation for the digital dash is to guide the future of electric cars 
 Currently the Formula SAE rules require a row of LED’s on the dashboard of any competing electric car.(SOURCE) The LED’s display information about system voltage and IMD status. If the digital dash can be built in such a way that it displays this information constantly and reliably perhaps the LED’s can be removed and the digital dash could be the new standard.
 
 
-[Proposed Design](https://github.com/noahterickson/DigitalDash/blob/master/proposal/ProjectProposal.ppt)
-
-![Proposed Dash](https://github.com/noahterickson/DigitalDash/blob/master/images/topbar.jpg)
-
 Current Design
 
 ![Current LED Indicator](https://github.com/noahterickson/DigitalDash/blob/master/images/currentLED.png)
