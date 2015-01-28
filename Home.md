@@ -18,9 +18,3 @@ Current Design
 
 ![Current LED Indicator](https://github.com/noahterickson/DigitalDash/blob/master/images/currentLED.png)
 
-Team Members:
-* Sean Koppenhofer
-* Chad Thueson
-* Rishal Dass
-* Jaime Rodriguez
-* Noah Erickson
