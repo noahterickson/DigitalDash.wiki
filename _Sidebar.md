@@ -16,5 +16,6 @@
 * [Meetings](https://github.com/noahterickson/DigitalDash/wiki/meetings)
 * [About The Team](https://github.com/noahterickson/DigitalDash/wiki/About-The-Team)
 
-**Updating the GUI**
+**Further Development**
+* [Updating the GUI](https://github.com/noahterickson/DigitalDash/wiki/updating-the-gui)
 * [Links](https://github.com/noahterickson/DigitalDash/wiki/links)
