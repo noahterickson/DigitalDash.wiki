@@ -1,6 +1,4 @@
-Portland State University
-
-Electrical and Computer Engineering
+Portland State University - Electrical and Computer Engineering
 
 Capstone 2014
 
