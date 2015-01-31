@@ -10,6 +10,6 @@ Capstone 2014
 * Sean Koppenhafer
 * Chad Thueson
 
-# Viking Motorsports
+## Viking Motorsports
 
 * Michal Podhradsky
