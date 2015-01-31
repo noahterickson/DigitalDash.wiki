@@ -2,7 +2,7 @@
 
 *Please note that this wiki is still under construction*
 
-[[https://github.com/noahterickson/DigitalDash/blob/master/images/pdx.png]]
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/pdx.jpg]]
 
 Welcome to the wiki for the Viking Motorsports Electric vehicle's digital dashboard project. The purpose of this project is to develop a digital dashboard for the Viking Motorsport Formula SAE electric car. The project is being completed for the Portland State University capstone program by a group of students in the electrical and computer engineering department.
 
