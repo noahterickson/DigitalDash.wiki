@@ -12,8 +12,6 @@
 
 [Project Schedule](https://github.com/noahterickson/DigitalDash/blob/master/Schedule/DigitalDashSchedule.pdf)
 
-[Market Analysis](https://github.com/noahterickson/DigitalDash/wiki/component-considerations)
-
 [About The Team](https://github.com/noahterickson/DigitalDash/wiki/About-The-Team)
 
 [Links](https://github.com/noahterickson/DigitalDash/wiki/links)
