@@ -13,3 +13,8 @@ Capstone 2014
 ## Viking Motorsports
 
 * Michal Podhradsky
+
+
+## Capstone Adviser
+
+* Christof Teuscher
