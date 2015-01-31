@@ -14,6 +14,6 @@
 
 [Market Analysis](https://github.com/noahterickson/DigitalDash/wiki/component-considerations)
 
-[About Us](https://github.com/noahterickson/DigitalDash/wiki/aboutus)
+[About The Team](https://github.com/noahterickson/DigitalDash/wiki/About-The-Team)
 
 [Links](https://github.com/noahterickson/DigitalDash/wiki/links)
