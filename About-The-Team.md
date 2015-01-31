@@ -5,7 +5,7 @@ Capstone 2014
 ## Team Members
 
 * Noah Erickson :rage1:
-* Rishal Dass :bowtie:
+* Rishal Dass :man_with_turban: :
 * Jaime Rodriguez :neckbeard:
 * Sean Koppenhafer :trollface:
 * Chad Thueson :man:
