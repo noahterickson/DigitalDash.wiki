@@ -2,6 +2,8 @@
 
 The objective of this unit is to provide the operator of the Viking Motorsports Formula SAE electric vehicle with information about the vehicles operation. The information will be gathered from the onboard vehicle control unit (VCU), deciphered by a main processing unit and displayed on a liquid crystal display (LCD) mounted in the operators view. Mission critical information, such as warnings about battery management systems (BMS), insulation-monitoring devices (IMD) and system temperatures will be displayed on the digital dash.
 
+![Electric Car](https://github.com/noahterickson/DigitalDash/blob/master/images/electric%20car.jpg)
+
 # Project Motivation
 The Viking Motorsports team has an internal combustion engine vehicle for Formula SAE races and their new electric car intended for the same purpose was modeled closely to it. With the addition of complex electrical systems it is the desire of the Viking Motorsports team to have this reflected in the aesthetics of the vehicle. The digital dash will integrate with the vehicles systems to display relevant information to the driver and will look good doing so.
 
