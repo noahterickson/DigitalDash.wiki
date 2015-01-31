@@ -24,7 +24,7 @@ The 4D Systems 3.5" screen has been chosen to be the display of the digital dash
 * CAN Transeiver
 |Unit|Cost|Max Transfer Rate|Multiple CAN Networks|
 |[[http://www.onsemi.com/PowerSolutions/product.do?id=AMIS-42700][AMIS-42700]]|$6|1 Mbit/Sec|Yes (2)|
-|[[http://ww1.microchip.com/downloads/en/DeviceDoc/21667f.pdf][AMIS-42700]]|$1.50|1 Mbit/Sec|No|
+|[[http://ww1.microchip.com/downloads/en/DeviceDoc/21667f.pdf][MCP-2551]]|$1.50|1 Mbit/Sec|No|
 
 
 
