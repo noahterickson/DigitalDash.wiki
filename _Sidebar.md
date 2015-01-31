@@ -22,6 +22,4 @@
 * [Adding CAN Messages](https://github.com/noahterickson/DigitalDash/wiki/adding-can-messages)
 * [Updating the GUI](https://github.com/noahterickson/DigitalDash/wiki/updating-the-gui)
 
-
-
 * [Links](https://github.com/noahterickson/DigitalDash/wiki/links)
