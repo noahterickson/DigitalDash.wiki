@@ -30,3 +30,6 @@ The GUI must be kept simple. The driver will only briefly be able to glance at t
 
 [[https://github.com/noahterickson/DigitalDash/blob/master/images/gui1.png]]
 
+* Block Diagram
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/blockdiagram.png]]
+
