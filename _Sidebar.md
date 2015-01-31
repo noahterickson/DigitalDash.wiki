@@ -10,7 +10,7 @@
 
 [Testing](https://github.com/noahterickson/DigitalDash/wiki/testing)
 
-[Project Schedule](https://github.com/noahterickson/DigitalDash/blob/master/Schedule/DigitalDashSchedule.pdf)
+[Project Schedule](https://github.com/noahterickson/DigitalDash/wiki/Project-Schedule)
 
 [About The Team](https://github.com/noahterickson/DigitalDash/wiki/About-The-Team)
 
