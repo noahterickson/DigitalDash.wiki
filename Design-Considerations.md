@@ -1,4 +1,5 @@
 # Micro-controller
+* [ATMega328](http://www.atmel.com/devices/atmega328.aspx)
 * [AT90CAN](http://www.atmel.com/devices/at90can128.aspx)
 * [ATSAM3X](http://www.atmel.com/tools/SAM3X-EK.aspx)
 
