@@ -1,8 +1,8 @@
-# Microcontroller
+# Micro-controller
 * [AT90CAN](http://www.atmel.com/devices/at90can128.aspx)
 * [ATSAM3X](http://www.atmel.com/tools/SAM3X-EK.aspx)
 
-The AT90CAN was our first
+The AT90CAN was the first option considered. The team had previous experience with Atmel AVR micro-controllers and the AT90CAN had a built in CAN transceiver. The micro-controller was proposed for use in a design review and after a brief discussion it was determined that a better micro-controller could be found. After a bit of further research the ATSAM3X was decided upon due to it being a 32-Bit Arm core running at 84 MHz.
 
 * [Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue)
 
