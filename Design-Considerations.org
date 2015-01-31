@@ -1,4 +1,4 @@
-* Micro-controller
+* Microcontroller
 |Unit|Cost|Fab Board|Can Controller|Can Library|SPI, I2C, UART etc|
 |[[http://www.atmel.com/devices/atmega328.aspx][ATMega328]]|$5|Yes|No|No|Yes|
 |[[http://www.atmel.com/devices/at90can128.aspx][AT90CAN]]|$8|Yes|Yes|Yes|Yes|
@@ -6,13 +6,12 @@
 |[[http://arduino.cc/en/Main/arduinoBoardUno][Arduino Uno]]|$30|No|No|No|Yes|
 |[[http://arduino.cc/en/Main/arduinoBoardDue][Arduino Due]]|$50|No|Yes|Kinda|Yes|
 
-The AT90CAN was the first option considered. The team had previous experience with Atmel AVR micro-controllers and the AT90CAN had a built in CAN transceiver. The micro-controller was proposed for use in a design review and after a brief discussion it was determined that a better micro-controller could be found. After a bit of further research the ATSAM3X was decided upon due to it being a 32-Bit Arm core running at 84 MHz versus the 8-bit AT90CAN
+The AT90CAN was the first option considered. The team had previous experience with Atmel AVR microcontrollers and the AT90CAN had a built in CAN transceiver. The microcontroller was proposed for use in a design review and after a brief discussion it was determined that a better microcontroller could be found. After a bit of further research the ATSAM3X was decided upon due to it being a 32-Bit Arm core running at 84 MHz versus the 8-bit AT90CAN
 running at 16 MHz. The more powerful ATSAM3X will miss less CAN messages than the AT90CAN and the only tradeoff is a few dollars and a little bit more design work. 
 
 A printed circuit board(PCB) will be created for the ATSAM3X with all the necessary components. This includes a voltage regulator, bypass caps as well as terminals to connect to the Viking Motorsports electric car CAN bus.
 
 * Screen Options
-
 |Unit|Cost|Size|Color|Visibility|Software|
 |[[http://store.earthlcd.com/ezLCD-313][Earth LCD]]|$219|3.5"|Yes|Yes|Yes|
 |[[http://www.newhavendisplay.com/nhd320240wxcotfhvi041-wmounting-tabs-p-610.html?zenid=baspg0di6so5t84e5s6jdabrn4][New Haven]]|$60|4.9"|No|Yes|No|
@@ -26,6 +25,8 @@ The 4D Systems 3.5" screen has been chosen to be the display of the digital dash
 |[[http://www.onsemi.com/PowerSolutions/product.do?id=AMIS-42700][AMIS-42700]]|$6|1 Mbit/Sec|Yes (2)|
 |[[http://ww1.microchip.com/downloads/en/DeviceDoc/21667f.pdf][MCP-2551]]|$1.50|1 Mbit/Sec|No|
 
+* GUI Layout
+The GUI must be kept simple. The driver will only briefly be able to glance at the digital dash so it must be colorful and simple.
 
 
 
