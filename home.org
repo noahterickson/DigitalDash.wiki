@@ -8,5 +8,5 @@ This wiki serves as the documentation and reference guide for developers and use
 |Project Overview|Adding to the GUI|Adding GUI functionality|stuff|
 |other stuff|stuffz|stualdskfj|placeholder|
 
-* Questions and comments?
+* Contact the Team
 Talk to us here
