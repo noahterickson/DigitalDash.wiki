@@ -1,6 +1,6 @@
 [Home](https://github.com/noahterickson/DigitalDash/wiki/home)
 
-**About the Project**
+**Capstone Documentation**
 
 * [Objective and Motivation](https://github.com/noahterickson/DigitalDash/wiki/Objective-and-Motivation)
 * [Requirements and Constraints](https://github.com/noahterickson/DigitalDash/wiki/Requirements-and-Constraints)
