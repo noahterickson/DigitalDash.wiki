@@ -5,6 +5,6 @@
 * A user manual (so Viking Motorsports can produce and use more units)
 
 # Success Criteria
-*put
-*stuff
-*here
+* put
+* stuff
+* here
