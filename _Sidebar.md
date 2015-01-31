@@ -6,7 +6,7 @@
 
 [Deliverables and Success Criteria](https://github.com/noahterickson/DigitalDash/wiki/Deliverables-and-Success-Criteria)
 
-[Budget & Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts)
+[Budget and Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts)
 
 [Testing](https://github.com/noahterickson/DigitalDash/wiki/testing)
 
