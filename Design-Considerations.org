@@ -28,5 +28,5 @@ The 4D Systems 3.5" screen has been chosen to be the display of the digital dash
 * GUI Layout
 The GUI must be kept simple. The driver will only briefly be able to glance at the digital dash so it must be colorful and simple.
 
-
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/gui1.png][GUI Mockup]]
 
