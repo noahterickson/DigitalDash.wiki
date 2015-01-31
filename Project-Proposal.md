@@ -1,1 +1,0 @@
-[Project Proposal](https://docs.google.com/spreadsheets/d/1zFvfq5-HCTyFY4TGWhuWmpHy9YP-WWAvMm9hdjBfdNk/edit?usp=sharing)
