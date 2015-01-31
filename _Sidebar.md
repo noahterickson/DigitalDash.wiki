@@ -11,7 +11,7 @@
 * [Testing](https://github.com/noahterickson/DigitalDash/wiki/testing)
 * [Project Schedule](https://github.com/noahterickson/DigitalDash/wiki/Project-Schedule)
 
-**About the team**
+**About the Team**
 
 * [Meetings](https://github.com/noahterickson/DigitalDash/wiki/meetings)
 * [About The Team](https://github.com/noahterickson/DigitalDash/wiki/About-The-Team)
