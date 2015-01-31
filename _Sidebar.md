@@ -8,6 +8,8 @@
 
 [Budget and Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts-list)
 
+[Prototyping](https://github.com/noahterickson/DigitalDash/wiki/prototyping)
+
 [Testing](https://github.com/noahterickson/DigitalDash/wiki/testing)
 
 [Project Schedule](https://github.com/noahterickson/DigitalDash/wiki/Project-Schedule)
