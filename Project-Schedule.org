@@ -6,7 +6,7 @@
 
 *** Project Schedule Overview
 
-|November 2014|Project assigned|
+|November 2014|Project Assigned|
 |December 2014|Research|
 |January 2015|Project Proposal|
 |February 2015|Prototype Development|
