@@ -1,6 +1,10 @@
+Portland State University
+
+Electrical and Computer Engineering
+
+Capstone 2014
+
 * Noah Erickson
-Electrical Engineering
-enoah@pdx.edu
 * Rishal Dass
 * Jaime Rodriguez
 * Sean Koppenhafer
