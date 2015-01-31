@@ -1,1 +1,0 @@
-Welcome to the wiki for the Viking Motorsports Electric vehicle's digital dashboard project. This wiki serves as the documentation and reference guide for developers and users of the digital dash. If this is your first visit to the digital dash project we recommend you start [at the project overview](https://github.com/noahterickson/DigitalDash/wiki/objective-and-motivation)
