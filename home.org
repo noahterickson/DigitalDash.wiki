@@ -1,3 +1,5 @@
+     #+STARTUP: align
+
 *Please note that this wiki is still under construction*
 
 Welcome to the wiki for the Viking Motorsports Electric vehicle's digital dashboard project.
