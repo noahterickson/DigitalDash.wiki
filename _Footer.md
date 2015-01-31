@@ -1,1 +1,1 @@
-FOOOTERRRR
+[Home](https://github.com/noahterickson/digitaldash/wiki)
