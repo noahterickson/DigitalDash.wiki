@@ -1,3 +1,5 @@
+About the Project
+
 * [Home](https://github.com/noahterickson/DigitalDash/wiki/home)
 * [Objective and Motivation](https://github.com/noahterickson/DigitalDash/wiki/Objective-and-Motivation)
 * [Requirements and Constraints](https://github.com/noahterickson/DigitalDash/wiki/Requirements-and-Constraints)
@@ -6,7 +8,12 @@
 * [Budget and Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts-list)
 * [Prototyping](https://github.com/noahterickson/DigitalDash/wiki/prototyping)
 * [Testing](https://github.com/noahterickson/DigitalDash/wiki/testing)
-* [Meetings](https://github.com/noahterickson/DigitalDash/wiki/meetings)
 * [Project Schedule](https://github.com/noahterickson/DigitalDash/wiki/Project-Schedule)
+
+About the team
+
+* [Meetings](https://github.com/noahterickson/DigitalDash/wiki/meetings)
 * [About The Team](https://github.com/noahterickson/DigitalDash/wiki/About-The-Team)
+
+Updating the GUI
 * [Links](https://github.com/noahterickson/DigitalDash/wiki/links)
