@@ -4,6 +4,7 @@
 
 The AT90CAN was the first option considered. The team had previous experience with Atmel AVR micro-controllers and the AT90CAN had a built in CAN transceiver. The micro-controller was proposed for use in a design review and after a brief discussion it was determined that a better micro-controller could be found. After a bit of further research the ATSAM3X was decided upon due to it being a 32-Bit Arm core running at 84 MHz.
 
+# Prototyping
 * [Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue)
 
 Microcontroller Options
