@@ -6,16 +6,22 @@
 * [Requirements and Constraints](https://github.com/noahterickson/DigitalDash/wiki/Requirements-and-Constraints)
 * [Design Considerations](https://github.com/noahterickson/DigitalDash/wiki/Design-Considerations)
 * [Deliverables, Success Criteria and Roadblocks](https://github.com/noahterickson/DigitalDash/wiki/Deliverables,-Success-Criteria-and-Roadblocks)
+* [Project Schedule](https://github.com/noahterickson/DigitalDash/wiki/Project-Schedule)
 * [Budget and Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts-list)
 * [Prototyping](https://github.com/noahterickson/DigitalDash/wiki/prototyping)
 * [Testing](https://github.com/noahterickson/DigitalDash/wiki/testing)
-* [Project Schedule](https://github.com/noahterickson/DigitalDash/wiki/Project-Schedule)
+
 
 **About the Team**
 
-* [Meetings](https://github.com/noahterickson/DigitalDash/wiki/meetings)
 * [About The Team](https://github.com/noahterickson/DigitalDash/wiki/About-The-Team)
+* [Meetings](https://github.com/noahterickson/DigitalDash/wiki/meetings)
+
 
 **Further Development**
+* [Adding CAN Messages](https://github.com/noahterickson/DigitalDash/wiki/adding-can-messages)
 * [Updating the GUI](https://github.com/noahterickson/DigitalDash/wiki/updating-the-gui)
+
+
+
 * [Links](https://github.com/noahterickson/DigitalDash/wiki/links)
