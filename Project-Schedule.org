@@ -1,6 +1,6 @@
 **Follow the following links to see a GANTT chart of the entire project schedule.**
 
-[[https://github.com/noahterickson/DigitalDash/blob/master/Project%20Schedule/Digital%20Dash%20Project%20Schedule.mpp][Project Schedule (Project Format)]
+[[https://github.com/noahterickson/DigitalDash/blob/master/Project%20Schedule/Digital%20Dash%20Project%20Schedule.mpp][Project Schedule (Project Format)]]
 
 [[https://github.com/noahterickson/DigitalDash/blob/master/Project%20Schedule/Digital%20Dash%20Project%20Schedule.pdf][Project Schedule (PDF Format)]]
 
