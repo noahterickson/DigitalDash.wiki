@@ -1,11 +1,13 @@
-Prototyping
+# Microcontroller
+* [AT90CAN](http://www.atmel.com/devices/at90can128.aspx)
+* [ATSAM3X](http://www.atmel.com/tools/SAM3X-EK.aspx)
+
+The AT90CAN was our first
 
 * [Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue)
 
 Microcontroller Options
 
-* [AT90CAN](http://www.atmel.com/devices/at90can128.aspx)
-* [ATSAM3X](http://www.atmel.com/tools/SAM3X-EK.aspx)
 
 
 
