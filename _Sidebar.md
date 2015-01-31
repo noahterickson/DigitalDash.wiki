@@ -4,7 +4,7 @@
 
 [Design Considerations](https://github.com/noahterickson/DigitalDash/wiki/Design-Considerations)
 
-[Deliverables and Success Criteria](https://github.com/noahterickson/DigitalDash/wiki/Deliverables-and-Success-Criteria)
+[Deliverables, Success Criteria and roadblocks](https://github.com/noahterickson/DigitalDash/wiki/Deliverables,-Success-Criteria-and-Roadblocks)
 
 [Budget and Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts-list)
 
