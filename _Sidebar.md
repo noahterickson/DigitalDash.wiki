@@ -1,10 +1,10 @@
 [Home & Overview](https://github.com/noahterickson/DigitalDash/wiki)
 
-[Requirements & Constraints](https://github.com/noahterickson/DigitalDash/wiki/Requirements-Constraints)
+[Requirements and Constraints](https://github.com/noahterickson/DigitalDash/wiki/Requirements-and-Constraints)
 
 [Design Considerations](https://github.com/noahterickson/DigitalDash/wiki/Design-Considerations)
 
-[Deliverables & Criteria for Success](https://github.com/noahterickson/DigitalDash/wiki/Deliverables-and-Success-Criteria)
+[Deliverables and Success Criteria](https://github.com/noahterickson/DigitalDash/wiki/Deliverables-and-Success-Criteria)
 
 [Budget & Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts)
 
