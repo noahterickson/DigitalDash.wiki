@@ -3,7 +3,7 @@ The budget for this project is $500.
 
 |Item|Cost|
 |[[http://www.atmel.com/tools/SAM3X-EK.aspx][ATSAM3X]]|~$12|
-|[[http://ww1.microchip.com/downloads/en/DeviceDoc/21667f.pdf][CAN Transeiver]]|$3|
+|[[http://ww1.microchip.com/downloads/en/DeviceDoc/21667f.pdf][CAN Transceiver]]|$3|
 |[[https://oshpark.com/][Custom PCB]]|~$25|
 |PCB Components|~$10|
 |[[http://www.4dsystems.com.au/product/uLCD_35DT/][4D Systems Display]]|$89|
