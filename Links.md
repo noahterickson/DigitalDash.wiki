@@ -6,3 +6,8 @@
 
 [Viking Motorsports Homepage](http://vms.groups.pdx.edu/)
 
+
+### 4D Systems Resources
+
+* [4D System Arduino Library](https://github.com/4dsystems/Diablo16-Serial-Arduino-Library)
+* [4D System Tutorials](http://www.4dsystems.com.au/appnotes)
