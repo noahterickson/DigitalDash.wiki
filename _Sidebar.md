@@ -1,23 +1,12 @@
-[Home](https://github.com/noahterickson/DigitalDash/wiki/home)
-
-[Objective and Motivation](https://github.com/noahterickson/DigitalDash/wiki/Objective-and-Motivation)
-
-[Requirements and Constraints](https://github.com/noahterickson/DigitalDash/wiki/Requirements-and-Constraints)
-
-[Design Considerations](https://github.com/noahterickson/DigitalDash/wiki/Design-Considerations)
-
-[Deliverables, Success Criteria and Roadblocks](https://github.com/noahterickson/DigitalDash/wiki/Deliverables,-Success-Criteria-and-Roadblocks)
-
-[Budget and Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts-list)
-
-[Prototyping](https://github.com/noahterickson/DigitalDash/wiki/prototyping)
-
-[Testing](https://github.com/noahterickson/DigitalDash/wiki/testing)
-
-[Meetings](https://github.com/noahterickson/DigitalDash/wiki/meetings)
-
-[Project Schedule](https://github.com/noahterickson/DigitalDash/wiki/Project-Schedule)
-
-[About The Team](https://github.com/noahterickson/DigitalDash/wiki/About-The-Team)
-
-[Links](https://github.com/noahterickson/DigitalDash/wiki/links)
+* [Home](https://github.com/noahterickson/DigitalDash/wiki/home)
+* [Objective and Motivation](https://github.com/noahterickson/DigitalDash/wiki/Objective-and-Motivation)
+* [Requirements and Constraints](https://github.com/noahterickson/DigitalDash/wiki/Requirements-and-Constraints)
+* [Design Considerations](https://github.com/noahterickson/DigitalDash/wiki/Design-Considerations)
+* [Deliverables, Success Criteria and Roadblocks](https://github.com/noahterickson/DigitalDash/wiki/Deliverables,-Success-Criteria-and-Roadblocks)
+* [Budget and Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts-list)
+* [Prototyping](https://github.com/noahterickson/DigitalDash/wiki/prototyping)
+* [Testing](https://github.com/noahterickson/DigitalDash/wiki/testing)
+* [Meetings](https://github.com/noahterickson/DigitalDash/wiki/meetings)
+* [Project Schedule](https://github.com/noahterickson/DigitalDash/wiki/Project-Schedule)
+* [About The Team](https://github.com/noahterickson/DigitalDash/wiki/About-The-Team)
+* [Links](https://github.com/noahterickson/DigitalDash/wiki/links)
