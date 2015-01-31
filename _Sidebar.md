@@ -1,4 +1,6 @@
-[Home & Overview](https://github.com/noahterickson/DigitalDash/wiki)
+[Home](https://github.com/noahterickson/DigitalDash/wiki/home)
+
+[Objective and Motivation](https://github.com/noahterickson/DigitalDash/wiki/Objective-and-Motivation)
 
 [Requirements and Constraints](https://github.com/noahterickson/DigitalDash/wiki/Requirements-and-Constraints)
 
