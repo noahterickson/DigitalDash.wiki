@@ -7,3 +7,6 @@ This wiki serves as the documentation and reference guide for developers and use
 |[[https://github.com/noahterickson/DigitalDash/wiki/objective-and-motivation][About the Digital Dash]]|[[https://github.com/noahterickson/DigitalDash/wiki/updating-the-gui][Updating the GUI]]|[[https://github.com/noahterickson/DigitalDash/wiki/adding-can-messages][Adding CAN Messages]]|Modifying the digital dash|
 |Project Overview|Adding to the GUI|Adding GUI functionality|stuff|
 |other stuff|stuffz|stualdskfj|placeholder|
+
+* Questions and comments?
+Talk to us here
