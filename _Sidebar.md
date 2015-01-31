@@ -1,6 +1,7 @@
+[Home](https://github.com/noahterickson/DigitalDash/wiki/home)
+
 About the Project
 
-* [Home](https://github.com/noahterickson/DigitalDash/wiki/home)
 * [Objective and Motivation](https://github.com/noahterickson/DigitalDash/wiki/Objective-and-Motivation)
 * [Requirements and Constraints](https://github.com/noahterickson/DigitalDash/wiki/Requirements-and-Constraints)
 * [Design Considerations](https://github.com/noahterickson/DigitalDash/wiki/Design-Considerations)
