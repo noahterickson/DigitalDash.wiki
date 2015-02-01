@@ -8,7 +8,7 @@
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#23-performance-testing][2.3 Performance Testing]]
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#24-load-testing][2.4 Load Testing]]
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#25-stress-testing][2.5 Stress Testing]]
-- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#26-Ruggedized-testing][2.6 Ruggedized Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#26-ruggedized-testing][2.6 Ruggedized Testing]]
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#3-test-strategy][3 Test Strategy]]
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#31-testing-types][3.1 Testing Types]]
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#311-function-testing][3.1.1 Function Testing]]
@@ -53,7 +53,7 @@ The lists below identify items (functional requirements, non-functional requirem
 + Data from Arduino Due is being sent to LCD display
 + Data is being properly interpreted and displayed in GUI on LCD display
 
-** 2.2 User interface Testing
+** 2.2 User Interface Testing
 + LCD screen must be view-able in sunlight.
 + Project requirements: “The digital dash should be easily readable, big fonts, non-cluttered display.”
 + The following variables must be displayed on the LCD screen
