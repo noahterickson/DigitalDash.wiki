@@ -1,7 +1,10 @@
 * Navigation
 [[https://github.com/noahterickson/DigitalDash/wiki/Testing#1-objectives][1 Objectives]]
+
 [[https://github.com/noahterickson/DigitalDash/wiki/Testing#11-purpose][1.1 Purpose]]
+
 [[https://github.com/noahterickson/DigitalDash/wiki/Testing#12-scope][1.2 Scope]]
+
 [[https://github.com/noahterickson/DigitalDash/wiki/Testing#2-requirements-for-test][2 Requirements for Test]]
 
 2.1 Function Testing
