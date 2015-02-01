@@ -6,9 +6,9 @@
 * [Requirements and Constraints](https://github.com/noahterickson/DigitalDash/wiki/Requirements-and-Constraints)
 * [Design Considerations](https://github.com/noahterickson/DigitalDash/wiki/Design-Considerations)
 * [Deliverables, Success Criteria and Roadblocks](https://github.com/noahterickson/DigitalDash/wiki/Deliverables,-Success-Criteria-and-Roadblocks)
+* [Solution](https://github.com/noahterickson/DigitalDash/wiki/solution)
 * [Project Schedule](https://github.com/noahterickson/DigitalDash/wiki/Project-Schedule)
 * [Budget and Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts-list)
-* [Solution](https://github.com/noahterickson/DigitalDash/wiki/solution)
 * [Testing](https://github.com/noahterickson/DigitalDash/wiki/testing)
 
 
