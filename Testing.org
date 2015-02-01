@@ -1,7 +1,7 @@
 * Navigation
-1 Objectives
-1.1 Purpose
-1.2 Scope
+[[https://github.com/noahterickson/DigitalDash/wiki/Testing#1-objectives][1 Objectives]]
+[[][1.1 Purpose]]
+[[https://github.com/noahterickson/DigitalDash/wiki/Testing#1-objectives][1.2 Scope]]
 2 Requirements for Test
 2.1 Function Testing
 2.2 User Interface Testing
