@@ -1,6 +1,6 @@
 *Please note that the complete testing procedures can be found [[https://github.com/noahterickson/DigitalDash/blob/master/Proposal/Test%20Plan.pdf][here.]]*
 
-The following encompasses the complete test plan document with the exception of section 6. The test document version shall have precedent over this wiki page.
+The following encompasses the complete test plan document with the exception of the test sheets found in the appendix, section 6. The test document version shall have precedent over this wiki page.
 
 * Navigation
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#1-objectives][1 Objectives]]
