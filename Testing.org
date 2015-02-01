@@ -14,8 +14,8 @@
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#311-function-testing][3.1.1 Function Testing]]
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#312-user-interface-testing][3.1.2 User Interface Testing]]
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#313-performance-testing][3.1.3 Performance Testing]]
-- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#314-load-testing][3.1.4 Load Testing]]
-- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#315-robustness-testing][3.1.5 Robustness Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#314-stress-testing][3.1.4 Stress Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#315-load-testing][3.1.5 Load Testing]]
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#4-testing-equipment][4 Testing Equipment]]
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#5-resources][5 Resources]]
 
