@@ -18,5 +18,5 @@ The final design will consist of a designed printed circuit board that contains:
 
 * [Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue)
 
-The Arduino Due contains the majority of the components needed to create the proposed
-The Viking Motorsports team is working on moving all their electrical systems over to use an Arduino Due. The digital dash team is planning on using an Arduino Due to prototype the digital dash mainboard. The ATSAM3X microcontroller is the brains of the Arduino Due which will allow all of our prototype code translate over to the final product.
+The Arduino Due conveniently contains the majority of the components needed to create the proposed final design. 
+The Viking Motorsports team is working on moving all their electrical systems over to use an Arduino Due. The digital dash team is planning on using an Arduino Due to prototype the digital dash mainboard. The final design will not contain the Arduino Due due to size constraints. The ATSAM3X microcontroller is the brains of the Arduino Due which will allow all of our prototype code translate over to the final product.
