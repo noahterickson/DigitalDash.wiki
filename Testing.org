@@ -6,19 +6,18 @@
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#21-function-testing][2.1 Function Testing]]
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#22-user-interface-testing][2.2 User Interface Testing]]
 - [[https://github.com/noahterickson/DigitalDash/wiki/Testing#23-performance-testing][2.3 Performance Testing]]
-2.3 Performance Testing
-2.4 Load Testing
-2.5 Stress Testing
-2.6 Robustness Testing
-3 Test Strategy
-3.1 Testing Types
-3.1.1 Function Testing
-3.1.2 User Interface Testing
-3.1.3 Performance Testing
-3.1.4 Load Testing
-3.1.5 Robustness Testing
-4 Testing Equipment
-5 Resources
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#24-load-testing][2.4 Load Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#24-stress-testing][2.5 Stress Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#24-robustness-testing][2.6 Robustness Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#3-test-strategy][3 Test Strategy]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#31-testing-types][3.1 Testing Types]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#311-function-testing][3.1.1 Function Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#312-user-interface-testing][3.1.2 User Interface Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#313-performance-testing][3.1.3 Performance Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#314-load-testing][3.1.4 Load Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#315-robustness-testing][3.1.5 Robustness Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#4-testing-equipment][4 Testing Equipment]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#5-resources][5 Resources]]
 
 * 1 Objectives
 
