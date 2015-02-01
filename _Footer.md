@@ -1,1 +1,1 @@
-[Home](https://github.com/noahterickson/digitaldash/wiki/home) | [About](https://github.com/noahterickson/digitaldash/wiki/objective-and-motivation) | [Team](https://github.com/noahterickson/digitaldash/wiki/about-the-team)       Portland State University ECE
+[Home](https://github.com/noahterickson/digitaldash/wiki/home) | [About](https://github.com/noahterickson/digitaldash/wiki/objective-and-motivation) | [Team](https://github.com/noahterickson/digitaldash/wiki/about-the-team)       2015 Portland State University ECE
