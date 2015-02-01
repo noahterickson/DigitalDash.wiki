@@ -1,14 +1,11 @@
 * Navigation
-[[https://github.com/noahterickson/DigitalDash/wiki/Testing#1-objectives][1 Objectives]]
-
-[[https://github.com/noahterickson/DigitalDash/wiki/Testing#11-purpose][1.1 Purpose]]
-
-[[https://github.com/noahterickson/DigitalDash/wiki/Testing#12-scope][1.2 Scope]]
-
-[[https://github.com/noahterickson/DigitalDash/wiki/Testing#2-requirements-for-test][2 Requirements for Test]]
-
-2.1 Function Testing
-2.2 User Interface Testing
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#1-objectives][1 Objectives]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#11-purpose][1.1 Purpose]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#12-scope][1.2 Scope]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#2-requirements-for-test][2 Requirements for Test]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#21-function-testing][2.1 Function Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#22-user-interface-testing][2.2 User Interface Testing]]
+- [[https://github.com/noahterickson/DigitalDash/wiki/Testing#23-performance-testing][2.3 Performance Testing]]
 2.3 Performance Testing
 2.4 Load Testing
 2.5 Stress Testing
