@@ -14,6 +14,26 @@ The final design will consist of a designed printed circuit board that contains:
 * Terminal for programming
 * Terminals for power and CAN connectivity
 
+# Hardware
+
+## Mainboard
+The mainboard will be designed to house the microcontroller, power supply and other necessary components for their functionality. The final mainboard will be a printed circuit board.
+### Microcontroller
+The microcontroller will be the brains of the digital dash. It will acquire messages sent across the CAN bus and decide what information is needed to be displayed on the dash. The microcontroller will connect to the CAN bus and the display. The microcontroller used will be an ATSAM3X. The ATSAM3X is a 32-bit, 84-MHz microcontroller that will operate quick enough to handle the messages being transmitted on the CAN bus. The ATSAM3X is also the microcontroller found in the Arduino Due, which is planned to be used on the electric vehicle. The microcontroller will be located on the mainboard.
+
+### CAN Transceiver
+The CAN transceiver that will be used is a MCP2551. The CAN transceivers job is to merge two CAN busses together. The electric vehicle has two CAN busses, one from the vehicle control unit (VCU) and one from the battery management system (BMS). These CAN busses have different baud rates and cannot be simply connected to each other. The job of the CAN transceiver is to take the two busses and merge them onto a single bus. The device comes in either a through hole or surface mount package. The CAN transceiver will be located on the mainboard.
+## Power Supply
+The power supply will deliver power to the display and the microcontroller. The power supply will draw power from the 12V rail that is supplying the VCU and will be stepped down through voltage regulators to 5V. There will be plenty of bypass capacitors in order to reduce voltage spikes seen across the components. The power supply will be located on the mainboard.
+### Voltage Regulator
+The voltage regulator that will be used is an LM7805 or a variation of it. The voltage regulator has an input that ranges from a steady 6-12V and an output of 5V. The device comes in either a through hole or surface mount package. The voltage regulator will be located on the mainboard.
+## Display
+The display will visually output the information that is passed to it from the microcontroller. It will be capable of displaying color and will be visible in direct sunlight. The display must be large enough to see from the drivers viewpoint but also small enough to fit on the dash. The display will be a 4D Systems’ uLCD-35DT-AR. A polarizing shield will be placed over the screen to ensure that it can be read in sunlight.
+
+# Software
+## GUI Design
+The graphical user interface (GUI) will be the selling point of the digital dashboard that the customer will interact with and remember. It will be the visual output on the display and will be as simple as possible. The GUI will use a black background to minimize clutter and will have three large icons indicating BMS status, IMD status, and system temperatures. The battery voltage will be displayed in a simple manner with blocks dedicated to percentages of battery life.
+
 # Prototyping
 
 * [Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue)
