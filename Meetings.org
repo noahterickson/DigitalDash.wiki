@@ -2,7 +2,7 @@
 
 At the very minimum, two team meetings will occur per week. One meeting will be on Wednesdays at 10:15am. We will meet with our faculty adviser to update him on the projects progress for the week. Our faculty advisor has asked us to present the weekly progress slides in a round robin fashion, following this ordering:
 
-|Order|Team Member Presenting|Presents on|
+|Order|Team Member|Presents on|
 |1|Jaime|Jan. 7, Feb. 11, Mar. 18,|
 |2|Chad|Jan. 14, Feb. 18, Mar. 25|
 |3|Rishal|Jan. 21, Feb. 25|
