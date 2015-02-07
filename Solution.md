@@ -40,7 +40,8 @@ The display will visually output the information that is passed to it from the m
 
 # Software
 ## Microcontroller
-The microcontroller will handle all the logic behind determining what to do with the input CAN data.
+The microcontroller will handle all the logic behind determining what to do with the input CAN data. The microcontroller will send data to the display unit which has its own onboard graphical processor. The following is an example of how to send data to the screen:
+`WriteObject()`
 
 ## GUI Design
 The graphical user interface (GUI) will be the selling point of the digital dashboard that the customer will interact with and remember. It will be the visual output on the display and will be as simple as possible. The GUI will use a black background to minimize clutter and will have three large icons indicating BMS status, IMD status, and system temperatures. The battery voltage will be displayed in a simple manner with blocks dedicated to percentages of battery life.
