@@ -10,6 +10,7 @@
 * [Project Schedule](https://github.com/noahterickson/DigitalDash/wiki/Project-Schedule)
 * [Budget and Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts-list)
 * [Testing](https://github.com/noahterickson/DigitalDash/wiki/testing)
+* [Poster](https://github.com/noahterickson/DigitalDash/wiki/poster)
 
 
 **About the Team**
