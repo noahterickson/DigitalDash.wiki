@@ -41,6 +41,7 @@ The display will visually output the information that is passed to it from the m
 # Software
 ## Microcontroller
 The microcontroller will handle all the logic behind determining what to do with the input CAN data. The microcontroller will send data to the display unit which has its own onboard graphical processor. The following is an example of how to send data to the screen:
+
 `WriteObject()`
 
 ## GUI Design
