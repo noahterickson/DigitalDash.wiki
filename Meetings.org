@@ -10,14 +10,3 @@ At the very minimum, two team meetings will occur per week. One meeting will be 
 |5|Sean|Feb. 4., Mar. 11|
 
 Our second weekly meeting will occur on Friday nights, around 5pm to 6pm. This meeting will include group members only and will be dedicated to working on the project. Additional group meetings can be added as needed throughout the project.
-
-## Meeting Minutes
-
-### February 4th, 2015
-10:18am: Start meeting
-10:21am: Need to update the solution section of the wiki.  Include hardware and software pieces in the solution.
-10:24am: Be more specific in the proposal overall.
-10:27am: The poster presentation is on June 5th.
-10:31am: The screen needs to be sourced soon.
-10:34am: End slides.
-10:36am: End meeting.
