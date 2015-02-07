@@ -14,6 +14,13 @@ The final design will consist of a designed printed circuit board that contains:
 * Terminal for programming
 * Terminals for power and CAN connectivity
 
+# Block Diagram
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/blockdiagram.png]]
+
+### Interactions
+
+
+
 # Hardware
 ## Mainboard
 The mainboard will be designed to house the microcontroller, power supply and other necessary components for their functionality. The final mainboard will be a printed circuit board.
