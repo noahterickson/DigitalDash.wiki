@@ -18,7 +18,7 @@ The final design will consist of a designed printed circuit board that contains:
 [[https://github.com/noahterickson/DigitalDash/blob/master/images/blockdiagram.png]]
 
 ### Interactions
-
+The power supply will deliver power to both the LCD display and the microcontroller. The display will present the GUI to the driver and the microcon
 
 
 # Hardware
