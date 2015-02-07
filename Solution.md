@@ -21,6 +21,7 @@ The final design will consist of a designed printed circuit board that contains:
 * The power supply will deliver power to both the LCD display and the microcontroller.
 * The display will present the GUI to the driver.
 * The microcontroller will gather information from the CAN bus via the CAN transceivers.
+* The microcontroller will interpret CAN data and send values to the display unit.
 
 # Hardware
 ## Mainboard
