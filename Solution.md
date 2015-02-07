@@ -18,12 +18,14 @@ The final design will consist of a designed printed circuit board that contains:
 [[https://github.com/noahterickson/DigitalDash/blob/master/images/blockdiagram.png]]
 
 ### Interactions
-The power supply will deliver power to both the LCD display and the microcontroller. The display will present the GUI to the driver and the microcon
-
+* The power supply will deliver power to both the LCD display and the microcontroller.
+* The display will present the GUI to the driver.
+* The microcontroller will gather information from the CAN bus via the CAN transceivers.
 
 # Hardware
 ## Mainboard
 The mainboard will be designed to house the microcontroller, power supply and other necessary components for their functionality. The final mainboard will be a printed circuit board.
+
 ### Microcontroller
 The microcontroller will be the brains of the digital dash. It will acquire messages sent across the CAN bus and decide what information is needed to be displayed on the dash. The microcontroller will connect to the CAN bus and the display. The microcontroller used will be an ATSAM3X. The ATSAM3X is a 32-bit, 84-MHz microcontroller that will operate quick enough to handle the messages being transmitted on the CAN bus. The ATSAM3X is also the microcontroller found in the Arduino Due, which is planned to be used on the electric vehicle. The microcontroller will be located on the mainboard.
 
