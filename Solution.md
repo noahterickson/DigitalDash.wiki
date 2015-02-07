@@ -15,7 +15,6 @@ The final design will consist of a designed printed circuit board that contains:
 * Terminals for power and CAN connectivity
 
 # Hardware
-
 ## Mainboard
 The mainboard will be designed to house the microcontroller, power supply and other necessary components for their functionality. The final mainboard will be a printed circuit board.
 ### Microcontroller
@@ -31,6 +30,9 @@ The voltage regulator that will be used is an LM7805 or a variation of it. The v
 The display will visually output the information that is passed to it from the microcontroller. It will be capable of displaying color and will be visible in direct sunlight. The display must be large enough to see from the drivers viewpoint but also small enough to fit on the dash. The display will be a 4D Systems’ uLCD-35DT-AR. A polarizing shield will be placed over the screen to ensure that it can be read in sunlight.
 
 # Software
+## Microcontroller
+The microcontroller will handle all the logic behind determining what to do with the input CAN data.
+
 ## GUI Design
 The graphical user interface (GUI) will be the selling point of the digital dashboard that the customer will interact with and remember. It will be the visual output on the display and will be as simple as possible. The GUI will use a black background to minimize clutter and will have three large icons indicating BMS status, IMD status, and system temperatures. The battery voltage will be displayed in a simple manner with blocks dedicated to percentages of battery life.
 
