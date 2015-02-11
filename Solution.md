@@ -45,8 +45,8 @@ The microcontroller will handle all the logic behind determining what to do with
 
 `WriteObject();
 
-# Arduino Due CAN Library
-We are using the [Arduino Due CAN library](https://github.com/collin80/due_can) from collin80 on Github to recieve CAN messages. The library supports both polling and interrupt methods of handling CAN messages. Our project will be using an interrupt driven method to handle CAN messages.
+## Arduino Due CAN Library
+We are using the [Arduino Due CAN library](https://github.com/collin80/due_can) from collin80 on Github to recieve CAN messages. The library supports both polling and interrupt methods of handling CAN messages. Our project will be using an interrupt driven method.
 
 ## GUI Design
 The graphical user interface (GUI) will be the selling point of the digital dashboard that the customer will interact with and remember. It will be the visual output on the display and will be as simple as possible. The GUI will use a black background to minimize clutter and will have three large icons indicating BMS status, IMD status, and system temperatures. The battery voltage will be displayed in a simple manner with blocks dedicated to percentages of battery life.
