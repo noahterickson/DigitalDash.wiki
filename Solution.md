@@ -31,7 +31,7 @@ The mainboard will be designed to house the microcontroller, power supply and ot
 The microcontroller will be the brains of the digital dash. It will acquire messages sent across the CAN bus and decide what information is needed to be displayed on the dash. The microcontroller will connect to the CAN bus and the display. The microcontroller used will be an ATSAM3X. The ATSAM3X is a 32-bit, 84-MHz microcontroller that will operate quick enough to handle the messages being transmitted on the CAN bus. The ATSAM3X is also the microcontroller found in the Arduino Due, which is planned to be used on the electric vehicle. The microcontroller will be located on the mainboard.
 
 ### CAN Transceiver
-The CAN transceiver that will be used is a MCP2551. The CAN transceivers job is to merge two CAN busses together. The electric vehicle has two CAN busses, one from the vehicle control unit (VCU) and one from the battery management system (BMS). These CAN busses have different baud rates and cannot be simply connected to each other. The job of the CAN transceiver is to take the two busses and merge them onto a single bus. The device comes in either a through hole or surface mount package. The CAN transceiver will be located on the mainboard.
+The CAN transceiver that will be used is a MCP2551. The MCP2551 interprets signals from the CAN bus and converts them into signals the CAN controllers on the Arduino Due can use. The electric vehicle has two CAN buses, one from the PM100 motor controller, and one from the battery management system (BMS). These CAN buses have different baud rates and cannot be simply connected to each other. Therefore, we will need two MCP2551s to connect each of the Arduino Due's CAN controllers to their respective bus. The MCP2551 comes in either a through hole or surface mount package. The CAN transceiver will be located on the mainboard.
 ## Power Supply
 The power supply will deliver power to the display and the microcontroller. The power supply will draw power from the 12V rail that is supplying the VCU and will be stepped down through voltage regulators to 5V. There will be plenty of bypass capacitors in order to reduce voltage spikes seen across the components. The power supply will be located on the mainboard.
 ### Voltage Regulator
@@ -41,9 +41,12 @@ The display will visually output the information that is passed to it from the m
 
 # Software
 ## Microcontroller
-The microcontroller will handle all the logic behind determining what to do with the input CAN data. The microcontroller will send data to the display unit which has its own onboard graphical processor. The following is an example of how to send data to the screen:
+The microcontroller will handle all the logic behind determining what to do with the input CAN data. The microcontroller will gather data from the two CAN buses, process the incoming data, and then send the processed data to the screen over TTL serial. The screen has its own graphics processor to handle the graphical heavy lifting. The following is an example of how to send data to the screen:
 
-`WriteObject()`
+`WriteObject();
+
+# Arduino Due CAN Library
+We are using the [Arduino Due CAN library](https://github.com/collin80/due_can) from collin80 on Github to recieve CAN messages. The library supports both polling and interrupt methods of handling CAN messages. Our project will be using an interrupt driven method to handle CAN messages.
 
 ## GUI Design
 The graphical user interface (GUI) will be the selling point of the digital dashboard that the customer will interact with and remember. It will be the visual output on the display and will be as simple as possible. The GUI will use a black background to minimize clutter and will have three large icons indicating BMS status, IMD status, and system temperatures. The battery voltage will be displayed in a simple manner with blocks dedicated to percentages of battery life.
