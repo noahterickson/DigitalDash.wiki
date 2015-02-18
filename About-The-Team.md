@@ -11,7 +11,7 @@ Likes getting caught in the rain
 ### Jaime Rodriguez :neckbeard:
 Likes staying in with a glass of wine and a movie
 ### Sean Koppenhafer :trollface:
-Enjoys long walks on the beach
+Enjoys moderate walks on the beach
 ### Chad Thueson :man:
 Loves to laugh
 ## Viking Motorsports
