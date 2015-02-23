@@ -11,7 +11,7 @@ Likes getting caught in the rain
 ### Jaime Rodriguez :neckbeard:
 Likes staying in with a glass of wine and a movie
 ### Sean Koppenhafer :trollface:
-Enjoys moderate walks on the beach
+I am a computer engineering major that is setup to graduate in June 2015. I interned at Intel last summer in the Pre-Silicion Validation Department and currently have a job lined up there starting August 2015. In my free time I like to go hiking and work on my car. I've owned a 1991 Z28 Camaro for over 5 years now. In the future (aka after graduation), I plan to put some money a new powertrain and make it into a car I can keep for life.
 ### Chad Thueson :man:
 Loves to laugh
 ## Viking Motorsports
