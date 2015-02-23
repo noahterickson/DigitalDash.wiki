@@ -1,0 +1,11 @@
+Tools necessary to creation of the Digital dash are found here along with descriptions of why the were used.
+
+** Software
+*** Arduino IDE
+
+*** 4D Systems Visi-Genie
+
+
+** Hardware
+***Lab Tools
+Soldering irons, multimeters, crimpers, strippers, cutters, oscilloscopes for hardware integration.
