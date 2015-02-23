@@ -21,6 +21,7 @@
 **Development**
 
 * [Roadblocks](https://github.com/noahterickson/DigitalDash/wiki/roadblocks)
+* [Tools](https://github.com/noahterickson/DigitalDash/wiki/tools)
 
 **Further Development**
 * [Adding CAN Messages](https://github.com/noahterickson/DigitalDash/wiki/adding-can-messages)
