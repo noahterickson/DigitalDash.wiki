@@ -1,0 +1,5 @@
+Roadblocks the team encountered along the development process are captured here. Roadblocks are issues that range from small hindrances to work stopping problems.
+
+** Hardware
+*** CAN T-Splitter
+The CAN T-Splitter is a connector that connects the BMS and the GeVCU together. The splitter conains the CAN-high and CAN-low signals for the BMS and connect to the digital dash. The main roadblock encountered in the CAN T-splitter was not having the correct resistance across the CAN-high and CAN-low lines. The resistance must be as close to 60 ohms as possible. The first iteration of the CAN T-splitter made the line impedance incredibly difficult to track, ranging from 40 Ohms to 120 Ohms.
