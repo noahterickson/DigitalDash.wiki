@@ -7,5 +7,5 @@ Tools necessary to creation of the Digital dash are found here along with descri
 
 
 ** Hardware
-***Lab Tools
+*** Lab Tools
 Soldering irons, multimeters, crimpers, strippers, cutters, oscilloscopes for hardware integration.
