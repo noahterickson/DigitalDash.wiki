@@ -2,7 +2,9 @@ Roadblocks the team encountered along the development process are captured here.
 
 ** Software
 *** Arduino
-Sean and Chad are awesome and no roadblocks were encountered with the Arduino programming.
+The values that the RMS sends out need to be scaled in the Arduino code. The RMS datasheet has some values for the scaling that are incorrect. The proper scaling that needs to be applied to the RMS values is:
+
+
 
 *** LCD Driver & GUI
 Stufff
@@ -10,3 +12,7 @@ Stufff
 ** Hardware
 *** CAN T-Splitter
 The CAN T-Splitter is a connector that connects the BMS and the GeVCU together. The splitter conains the CAN-high and CAN-low signals for the BMS and connect to the digital dash. The main roadblock encountered in the CAN T-splitter was not having the correct resistance across the CAN-high and CAN-low lines. The resistance must be as close to 60 ohms as possible. The first iteration of the CAN T-splitter made the line impedance incredibly difficult to track, ranging from 40 Ohms to 120 Ohms.
+
+3/13/15 Update:
+
+The BMS T-Splitter is still causing problems. Michal helped us troubleshoot it and it looks as though we only need resistors at the end we are connecting the CAN transceivers to.
