@@ -5,6 +5,8 @@ Tools necessary to creation of the Digital dash are found here along with descri
 
 *** 4D Systems Visi-Genie
 
+*** Eagle CAD
+
 
 ** Hardware
 *** Lab Tools
