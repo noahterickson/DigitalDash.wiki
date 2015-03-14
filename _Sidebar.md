@@ -11,6 +11,7 @@
 * [Budget and Parts List](https://github.com/noahterickson/DigitalDash/wiki/budget-and-parts-list)
 * [Testing](https://github.com/noahterickson/DigitalDash/wiki/testing)
 * [Poster](https://github.com/noahterickson/DigitalDash/wiki/poster)
+* [Report](http://github.com/noahterickson/DigitalDash/wiki/report)
 
 
 **About the Team**
