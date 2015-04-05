@@ -2,11 +2,11 @@
 
 The Viking Motorsports team requested that a prototype of the digital dash be present at the first track day of the season in early April 2015. The development team was a little off track for creating a prototype so quickly. The enclosure design was to be in the dashboard underneath the LEDs but ended up being a crude acrylic cut enclosure. We did a few test mountings of the enclosure on April 3rd. The first was right above the dashboard which turned out obstruct the drivers vision. The final mounting for the prototype was offset on the left side-pod as shown below:
 
-[[https://github.com/noahterickson/DigitalDash/blob/master/images/Prototype/IMG_20150403_181923_896.jpg]]
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/Prototype/mockup.jpg]]
 
 Of course the prototype would not be complete without the electrical functionality. The enclosure houses the Arduino Due that we have been using for software development as well as the LCD screen to display information. Previously the two CAN buses had been fed into a breadboard which held two CAN transceivers. The prototype required something a little more robust so we routed a circuit board in the Electronics Prototyping Lab (EPL) as shown below: 
 
-[[https://github.com/noahterickson/DigitalDash/blob/master/images/Prototype/IMG_20150403_181923_896.jpg]]
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/Prototype/eplpcb.jpg]]
 
 ** Bill of Materials
 
