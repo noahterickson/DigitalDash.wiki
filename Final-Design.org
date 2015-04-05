@@ -4,4 +4,4 @@ OSH Park
 
 [[https://github.com/noahterickson/DigitalDash/blob/master/images/Board_PICS/Top.png]]
 
-[[https://github.com/noahterickson/DigitalDash/blob/master/images/Board_PICS/bottom.png]]
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/Board_PICS/Bottom.png]]
