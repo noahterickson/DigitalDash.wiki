@@ -22,6 +22,7 @@
 **Development**
 
 * [Prototype](http://github.com/noahterickson/DigitalDash/wiki/prototype)
+* [Final Design](http://github.com/noahterickson/DigitalDash/wiki/finalDesign)
 * [Milestones](http://github.com/noahterickson/DigitalDash/wiki/milestones)
 * [Roadblocks](https://github.com/noahterickson/DigitalDash/wiki/roadblocks)
 * [Tools](https://github.com/noahterickson/DigitalDash/wiki/tools)
