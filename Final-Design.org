@@ -1,6 +1,6 @@
 ** Printed Circuit Board
 
-OSH Park
+In order to reduce the size of the overall digital dash the development team has designed a smaller circuit board that houses the necessary components of an Arduino Due. The custom printed circuit board (PCB) contains the components for the ATSAM3X processor to function as well as the connections needed to interface with the VMS car. See below for a rendering of the custom PCB from OSH Park.
 
 [[https://github.com/noahterickson/DigitalDash/blob/master/images/Board_PICS/Top.png]]
 
