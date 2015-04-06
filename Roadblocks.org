@@ -18,3 +18,8 @@ The CAN T-Splitter is a connector that connects the BMS and the GeVCU together. 
 3/13/15 Update:
 
 The BMS T-Splitter is still causing problems. Michal helped us troubleshoot it and it looks as though we only need resistors at the end we are connecting the CAN transceivers to.
+
+*** Printed Circuit Board
+Some traces of the designed circuit board in Eagle CAD were too small to be printed in the electronics prototyping lab at PSU. We did some revisions and these issues were fixed. T
+
+The package that the ATSAM3X comes in is very small and we can probably not solder it to an EPL printed board due to the lack of a solder mask.
