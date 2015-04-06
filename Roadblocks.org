@@ -9,7 +9,7 @@ The values that the RMS sends out need to be scaled in the Arduino code. The RMS
 
 
 *** LCD Driver & GUI
-Stufff
+The LCD screen was dropped and cracked on March 24th. We replaced it on March 27th.
 
 ** Hardware
 *** CAN T-Splitter
