@@ -1,13 +1,16 @@
 Tools necessary to creation of the Digital dash are found here along with descriptions of why the were used.
 
 ** Software
-*** Arduino IDE
-
-*** 4D Systems Visi-Genie
-
-*** Eagle CAD
-
++ Arduino IDE
++ 4D Systems Visi-Genie
++ Eagle CAD
++ Excel
 
 ** Hardware
-*** Lab Tools
-Soldering irons, multimeters, crimpers, strippers, cutters, oscilloscopes for hardware integration.
++ Soldering Irons
++ Multimeter
++ Crimpers, strippers, cutters
++ Lots of strippers
++ Oscilloscopes
++ PCB Router in the EPL
++ Laser cutter in the EPL
