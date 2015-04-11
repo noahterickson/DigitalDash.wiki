@@ -14,5 +14,5 @@ Currently the Formula SAE rules require a row of LED’s on the dashboard of any
 
 ## Current Design
 
-![Current LED Indicator](https://github.com/noahterickson/DigitalDash/blob/master/images/currentLED.png)
+![Current LED Indicator](https://github.com/noahterickson/DigitalDash/blob/master/images/pictures/currentLED.png)
 
