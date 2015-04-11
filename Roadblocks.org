@@ -23,3 +23,6 @@ The BMS T-Splitter is still causing problems. Michal helped us troubleshoot it a
 Some traces of the designed circuit board in Eagle CAD were too small to be printed in the electronics prototyping lab at PSU. We did some revisions and these issues were fixed. T
 
 The package that the ATSAM3X comes in is very small and we can probably not solder it to an EPL printed board due to the lack of a solder mask.
+
+*** Car Disassembled
+On Friday, April 10th, the old electric car no longer has a BMS in it. BMS Troubleshooting will have to be postponed.
