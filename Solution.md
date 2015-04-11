@@ -15,7 +15,7 @@ The final design will consist of a designed printed circuit board that contains:
 * Terminals for power and CAN connectivity
 
 # Block Diagram
-[[https://github.com/noahterickson/DigitalDash/blob/master/images/blockdiagram.png]]
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/Diagrams/blockdiagram.png]]
 
 ### Interactions
 * The power supply will deliver power to both the LCD display and the microcontroller.
