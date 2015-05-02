@@ -20,5 +20,9 @@ We are still having trouble picking up BMS data from the CAN bus.
 ** PCBs Ordered From OSH Park
 + 4/10/2015
 
-** Track Day Prototype Complete
-+ 4/*/2015
+** PCB Populated
++ 4/23/2015
+
+** Demo Unit Prototype
++ 4/23/2015
+
