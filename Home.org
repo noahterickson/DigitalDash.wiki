@@ -1,4 +1,4 @@
-* Digital Dashboard Project
+* Digital Dashboard for a Formula SAE Electric Vehicle
 
 *Please note that this wiki is under construction.*
 
