@@ -32,5 +32,13 @@ The package that the ATSAM3X comes in is very small and we can probably not sold
 
 We tried routing the ATSAM3X package size on a board in the EPL. The pads are very small but with a solder mask it should be manageable.
 
+4/23/2015 Update:
+
+We got the custom PCB's from OSH Park today and populated one. We may have shorted the ATMEGA16u2 as it is not able to program the ATSAM3X. We are looking into a solution for this.
+
+5/1/2015 Update:
+
+We ordered a ATMEGA16u2 board today that is specifically for programming an ATSAM3X. This should come in within the next few days. We have to remove the ATMEGA16u2 from our custom PCB and mod wire the proper connections.
+
 *** Car Disassembled
 On Friday, April 10th, the old electric car no longer has a BMS in it. BMS Troubleshooting will have to be postponed.
