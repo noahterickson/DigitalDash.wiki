@@ -12,4 +12,12 @@ Of course the prototype would not be complete without the electrical functionali
 
 A [[https://github.com/noahterickson/DigitalDash/blob/master/Hardware/PrototypeBOM.xlsx][bill of materials]] has been put together for the Arduino Due prototype. The total cost of the parts is $44.46 per board.
 
-[[http://www.amazon.com/Mini-Locking-Sticky-3-18mm-Boards-4-8mm/dp/B00NRHA0JE][Standoffs]]
+
+
+The building process of the electric vehicle is running behind and the track day may not happen before June. We are starting a demo unit for the digital dash.
+
+* Demo Unit
+
+The development team needed a way to demonstrate that the digital dash works without installing it to the electric vehicle. To accomplish this we created a demonstration unit. The demonstration unit takes user input in the form of potentiometers and switches to emulate the electric vehicle behavior. These inputs are read by the electric vehicles eVCU (off-board the car) and converted to CAN messages and sent to the digital dash.
+
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/demounit.jpg]]
