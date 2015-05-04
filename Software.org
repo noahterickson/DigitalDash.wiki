@@ -1,2 +1,2 @@
-The software for the Digital Dash project was developed using the Arduino IDE. You can find the [[source code here.][https://github.com/noahterickson/DigitalDash/tree/master/Software/DIGITAL_DASH]]
+The software for the Digital Dash project was developed using the Arduino IDE. You can find the [[https://github.com/noahterickson/DigitalDash/tree/master/Software/DIGITAL_DASH][source code here.]]
 Just open the source code in the Arduino IDE and upload it to an Arduino Due, or any ATSAM3X with an Arduino bootloader.
