@@ -1,4 +1,4 @@
-**How to Install**
+* How to Install
 
 If you have Git installed we recommend that you clone our repository with:
 #+BEGIN_EXAMPLE+#
