@@ -9,7 +9,7 @@ The Viking Motorsports team has an internal combustion engine vehicle for Formul
 
 Another motivation for the digital dash is to guide the future of electric cars created for the purpose of Formula SAE. The Viking Motorsports team would like to have the digital dash be open source so they can share it with other teams that are interested. Perhaps if enough teams adapt to a digital dash the product can evolve over time to support new features outside the scope of this proposal.
 
-Currently the Formula SAE rules require a row of LED’s on the dashboard of any competing electric car.(SOURCE) The LED’s display information about system voltage and IMD status. If the digital dash can be built in such a way that it displays this information constantly and reliably perhaps the LED’s can be removed and the digital dash could be the new standard.
+Currently the Formula SAE rules require a row of LED’s on the dashboard of any competing electric car. The LED’s display information about system voltage and IMD status. If the digital dash can be built in such a way that it displays this information constantly and reliably perhaps the LED’s can be removed and the digital dash could be the new standard.
 
 
 ## Current Design
