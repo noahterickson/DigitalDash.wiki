@@ -9,8 +9,9 @@ Welcome to the wiki for the Viking Motorsports Electric vehicle's digital dashbo
 This wiki serves as the documentation and reference guide for developers and users of the digital dash. If this is your first visit to the digital dash project we recommend you start [[https://github.com/noahterickson/DigitalDash/wiki/objective-and-motivation][at the project overview.]]
 
 * Navigation
-|[[https://github.com/noahterickson/DigitalDash/wiki/build-your-own][Build Your Own]]|[[https://github.com/noahterickson/DigitalDash/wiki/updating-the-gui][test]]|[[https://github.com/noahterickson/DigitalDash/wiki/objective-and-motivation][Objective And Motivation]]|
 |Build Your Own|Adding to the GUI|Capstone Documentation|
+|[[https://github.com/noahterickson/DigitalDash/wiki/build-your-own][Build Your Own]]|[[https://github.com/noahterickson/DigitalDash/wiki/updating-the-gui][test]]|[[https://github.com/noahterickson/DigitalDash/wiki/objective-and-motivation][Objective And Motivation]]|
+
 
 
 
