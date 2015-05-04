@@ -2,9 +2,10 @@
 
 **Build Your Own**
 
-* [Software](https://github.com/noahterickson/DigitalDash/wiki/software)
-* [Hardware](https://github.com/noahterickson/DigitalDash/wiki/software)
-* [Integration with Vehicle](https://github.com/noahterickson/DigitalDash/wiki/software)
+* [Arduino Software](https://github.com/noahterickson/DigitalDash/wiki/arduino-software)
+* [Screen Software](https://github.com/noahterickson/DigitalDash/wiki/screen-software)
+* [Hardware](https://github.com/noahterickson/DigitalDash/wiki/hardware)
+* [Integration with Vehicle](https://github.com/noahterickson/DigitalDash/wiki/integrate-with-vehicle)
 
 **About the Team**
 
