@@ -1,9 +1,12 @@
 [Home](https://github.com/noahterickson/DigitalDash/wiki/home)
 
+** Build Your Own**
+
 **About the Team**
 
 * [About The Team](https://github.com/noahterickson/DigitalDash/wiki/About-The-Team)
 * [Meetings](https://github.com/noahterickson/DigitalDash/wiki/meetings)
+* [Links](https://github.com/noahterickson/DigitalDash/wiki/links)
 
 **Development**
 
@@ -12,11 +15,6 @@
 * [Milestones](http://github.com/noahterickson/DigitalDash/wiki/milestones)
 * [Roadblocks](https://github.com/noahterickson/DigitalDash/wiki/roadblocks)
 * [Tools](https://github.com/noahterickson/DigitalDash/wiki/tools)
-
-**Further Development**
-* [Adding CAN Messages](https://github.com/noahterickson/DigitalDash/wiki/adding-can-messages)
-* [Updating the GUI](https://github.com/noahterickson/DigitalDash/wiki/updating-the-gui)
-* [Links](https://github.com/noahterickson/DigitalDash/wiki/links)
 
 **Capstone Documentation**
 
