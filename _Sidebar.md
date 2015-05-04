@@ -1,9 +1,10 @@
 [Home](https://github.com/noahterickson/DigitalDash/wiki/home)
 
 **Build Your Own**
-*[Software](https://github.com/noahterickson/DigitalDash/wiki/software)
-*[Hardware](https://github.com/noahterickson/DigitalDash/wiki/software)
-*[Integration with Vehicle](https://github.com/noahterickson/DigitalDash/wiki/software)
+
+* [Software](https://github.com/noahterickson/DigitalDash/wiki/software)
+* [Hardware](https://github.com/noahterickson/DigitalDash/wiki/software)
+* [Integration with Vehicle](https://github.com/noahterickson/DigitalDash/wiki/software)
 
 **About the Team**
 
