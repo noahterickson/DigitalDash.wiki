@@ -11,4 +11,6 @@ Once you have a copy of the repository navigate to the "software/DIGITAL_DASH" d
 
 * Changing CAN messages
 
-The software that was developed for our Capstone project included CAN capability for two systems, the Viking Motorsports battery management system (BMS) and the motor (RMS). In order to change add functionality with a new CAN system, such as a different motor device, the entirety of "CAN0.cpp" must be recreated to suit the specific CAN message IDs of the motor device. The CAN message IDs should appear in a provided datasheet. As this varies between devices you are on your own for this.
+The software that was developed for our Capstone project included CAN capability for two systems, the Viking Motorsports battery management system (BMS) and the motor (RMS). In order to change add functionality with a new CAN system, such as a different motor device, the entirety of "CAN0.cpp" must be recreated to suit the specific CAN message IDs of the motor device. The CAN message IDs should appear in a provided datasheet. 
+
+As this varies between devices you are on your own for this. We recommend that you use the "due_can" library in the repository as a reference.
