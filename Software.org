@@ -8,3 +8,5 @@ git clone https://github.com/noahterickson/digitaldash
 If you prefer not to use Git you can download the repository as a [[https://github.com/noahterickson/DigitalDash/archive/master.zip][.zip here]].
 
 Once you have a copy of the repository navigate to the "software/DIGITAL_DASH" directory. Open up "DIGITAL_DASH.ino" in the Arduino IDE and upload it to an Arduino Due or any ATSAM3X with the Arduino bootloader.
+
+* Changing CAN messages
