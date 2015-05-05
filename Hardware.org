@@ -12,3 +12,6 @@ If you get a custom PCB made, we made a handy [[https://github.com/noahterickson
 The custom board and parts may set you back around $60.00. You can decide for yourself if you want to spend the extra $10 over the Arduino Due to get a smaller unit size, direct plug pin header and the integrated CAN transceiver.
 
 Assembling the custom Arduino Due can be a bit of a hassle. We recommend the use of a component pad stencil and the use of solder paste. When you have a nice layer of solder paste throw the board in the reflow oven.
+
+* Arduino Due
+
