@@ -6,3 +6,9 @@ We created a custom Arduino Due for the digital dash for the following purposes:
 + Integrate the CAN transceiver board into the custom Arduino Due
 
 You can find the schematic and board layout that we developed in EagleCAD in the "Hardware/Final Design" directory,  [[https://github.com/noahterickson/DigitalDash/tree/master/Hardware/FinalDesign][or here.]] Feel free to send this board out to a PCB manufacturer, we chose OSH Park located in Lake Oswego, OR.
+
+If you get a custom PCB made, we made a handy [[https://github.com/noahterickson/DigitalDash/blob/master/Hardware/FinalDesign/PrototypeBOM.xlsx][bill of materials.]] Note the bill of materials is also found in the same directory as the custom board.
+
+The custom board and parts may set you back around $60.00. You can decide for yourself if you want to spend the extra $10 over the Arduino Due to get a smaller unit size, direct plug pin header and the integrated CAN transceiver.
+
+Assembling the custom Arduino Due can be a bit of a hassle. We recommend the use of a component pad stencil and the use of solder paste. When you have a nice layer of solder paste throw the board in the reflow oven.
