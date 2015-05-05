@@ -1,6 +1,10 @@
-* Materials Needed
+* Functional Blocks
 
-+ Arduino Due (or custom board)
+The digital dash has only a few functional blocks which makes assembly quite simple. The overall idea behind the digital dash is that the vehicles CAN buses will be connected to a CAN transceiver. The output of the CAN transceivers will send data to the Arduino which will pass the data to the screen module. The digital dash hardware is rather simple and only requires connection between few components, i.e. the screen to the Arduino, the Arduino to the CAN transceivers, and the CAN buses to the CAN transceivers. Some modifications may need to be implemented for functionality with certain systems.
+
+** Materials Needed
+
++ Arduino Due (or ATSAM3X equipped custom board)
 + Two CAN Transceivers on a breadboard or a custom PCB
 + 4D Systems Screen
 + Electric Vehicle
