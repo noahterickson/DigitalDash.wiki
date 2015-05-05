@@ -1,1 +1,8 @@
-* Custom Board to Screen
+* Custom Board
+
+We created a custom Arduino Due for the digital dash for the following purposes:
++ Cut down on total size of the unit
++ A pin header that plugs directly into the screen for a wireless connection
++ Integrate the CAN transceiver board into the custom Arduino Due
+
+You can find the schematic and board layout that we developed in EagleCAD in the "Hardware/Final Design" directory,  [[https://github.com/noahterickson/DigitalDash/tree/master/Hardware/FinalDesign][or here.]] Feel free to send this board out to a PCB manufacturer, we chose OSH Park located in Lake Oswego, OR.
