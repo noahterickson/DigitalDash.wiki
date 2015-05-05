@@ -1,0 +1,7 @@
+* Materials Needed
+
++ Arduino Due (or custom board)
++ Two CAN Transceivers on a breadboard or a custom PCB
++ 4D Systems Screen
++ Electric Vehicle
+
