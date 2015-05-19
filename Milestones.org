@@ -26,3 +26,5 @@ We are still having trouble picking up BMS data from the CAN bus.
 ** Demo Unit Prototype
 + 4/23/2015
 
+** Custom PCB Programmed
++ 5/18/2015
