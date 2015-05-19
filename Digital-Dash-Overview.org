@@ -1,0 +1,11 @@
+** What is it for?
+
+The increased complexity of electrical systems on board a Formula SAE car requires the driver to monitor critical parameters while operating the vehicle. The digital dash device facilitates the process of letting the driver know what is happening with the car.
+
+** Who is it for?
+
+The digital dash featured in this wiki was created for the use on Portland State University's Viking Motorsports Formula SAE electric car for the 2015 racing season. The design process has been thoroughly documented on this wiki with the intention that other organizations may also create a digital dash.
+
+** How does it work?
+
+A Formula SAE electric car has battery management and motor controller systems that send out messages on CAN buses. The digital dash connects to the vehicles CAN bus and searches for specific messages, translates them and displays them onto a screen for the driver to see. There are a few key components to the digital dash that can be further reviewed in the [[building overview][https://github.com/noahterickson/digitaldash/wiki/building-overview]] section.
