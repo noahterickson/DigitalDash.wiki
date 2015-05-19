@@ -1,0 +1,2 @@
+* CAN
+Plug in CAN high and low to channel one and channel two. We used an external Deutsch connector to do this.
