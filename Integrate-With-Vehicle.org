@@ -1,2 +1,5 @@
 * CAN
 Plug in CAN high and low to channel one and channel two. We used an external Deutsch connector to do this.
+
+* Install Screen
+Create an enclosure and mount it to the dashboard of the vehicle. We utilized Portland State's electronics prototyping lab to create an acrylic enclosure to house the parts and mount it in the dash of the vehicle.
