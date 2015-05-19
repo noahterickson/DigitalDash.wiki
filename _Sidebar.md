@@ -2,7 +2,7 @@
 
 **Build Your Own**
 
-* [Digital Dash](https://github.com/noahterickson/digitaldash/wiki/digital-dash)
+* [Digital Dash Overview](https://github.com/noahterickson/digitaldash/wiki/digital-dash-overview)
 * [Building Overview](https://github.com/noahterickson/digitaldash/wiki/building-overview)
 * [Arduino Software](https://github.com/noahterickson/DigitalDash/wiki/arduino-software)
 * [Screen Software](https://github.com/noahterickson/DigitalDash/wiki/screen-software)
