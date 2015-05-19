@@ -1,6 +1,6 @@
 * GUI Creation
 
-4D Systems has an IDE called "ViSi-Genie" specifically for quickly creating GUIs. We recommend you create a custom GUI to suit the needs of the vehicle. 
+4D Systems has an IDE called "ViSi-Genie" specifically for quickly creating GUIs. We recommend you create a custom GUI to suit the needs of the vehicle. ViSi-Genie GUI's can be stored on a microSD card that connects to the screen. The screen unit can be programmed with ViSi-Genie to use the files stores on the microSD card.
 
 * Arduino Compatibility
 
