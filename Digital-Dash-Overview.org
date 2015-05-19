@@ -8,4 +8,4 @@ The digital dash featured in this wiki was created for the use on Portland State
 
 ** How does it work?
 
-A Formula SAE electric car has battery management and motor controller systems that send out messages on CAN buses. The digital dash connects to the vehicles CAN bus and searches for specific messages, translates them and displays them onto a screen for the driver to see. There are a few key components to the digital dash that can be further reviewed in the [[building overview][https://github.com/noahterickson/digitaldash/wiki/building-overview]] section.
+A Formula SAE electric car has battery management and motor controller systems that send out messages on CAN buses. The digital dash connects to the vehicles CAN bus and searches for specific messages, translates them and displays them onto a screen for the driver to see. There are a few key components to the digital dash that can be further reviewed in the [[https://github.com/noahterickson/digitaldash/wiki/building-overview][Building Overview]] section.
