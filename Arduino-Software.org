@@ -11,8 +11,13 @@ Once you have a copy of the repository navigate to the "software/DIGITAL_DASH" d
 
 * Changing CAN messages
 
-The software that was developed for our Capstone project included CAN capability for two systems, the Viking Motorsports battery management system (BMS) and the motor (RMS). In order to change add functionality with a new CAN system, such as a different motor device, the entirety of "CAN0.cpp" must be recreated to suit the specific CAN message IDs of the motor device. The CAN message IDs should appear in a provided datasheet. 
+The software that was developed for our Capstone project included CAN capability for two systems, the Viking Motorsports battery management system (BMS) and the motor controller (RMS). In order to change functionality to fit a new system, such as a different motor device, either CAN0.cpp and CAN0.h or CAN1.cpp and CAN1.h must be modifided to suit the new system. CAN message IDs, interrupt handling functions, and CAN watches must be setup for the new CAN messages. The CAN message IDs should appear in a provided datasheet. 
 
-As this varies between devices you are on your own for this. We recommend that you use the "due_can" library in the repository as a reference.
+As this varies between devices, we cannot provide exact information on how to go about this. We recommend that you use the "due_can" library in the repository and our own code as a reference.
 
 * How It Works
+The software was written in the Arduino IDE. Most of the code is written in C and given a .cpp extension to please the Arduino IDE.
+
+The software uses the due_can library from collin80 on Github: https://github.com/collin80/due_can. The due_can library allows us to receive CAN messages from the RMS and the BMS CAN lines on an interrupt basis. When a CAN message is received, the library calls the correct interrupt handler function for the CAN network that received the message. The interrupt handler function then passes off the message to its respective function that will interpret the data.
+
+Once the data has been interpreted, our software sends the data off to the 4D systems screen. To accomplish this, we used the 4D systems Arudino library which can be found here: https://github.com/4dsystems/ViSi-Genie-Arduino-Library. To update the screen, we use the 4D systems library functions in the main loop of the program. This allows us to update the screen whenever a CAN interrupt is not occuring. Doing so ensures that the screen will update in a timely fashion after receiving new data.
