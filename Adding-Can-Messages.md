@@ -1,1 +1,0 @@
-In addition to adding CAN capabilities to the microcontroller, be sure to [Update the GUI](https://github.com/noahterickson/DigitalDash/wiki/updating-the-gui) in order to use the added functionality.
