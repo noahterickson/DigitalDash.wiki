@@ -10,7 +10,7 @@ Of course the prototype would not be complete without the electrical functionali
 
 ** Bill of Materials
 
-A [[https://github.com/noahterickson/DigitalDash/blob/master/Hardware/PrototypeBOM.xlsx][bill of materials]] has been put together for the Arduino Due prototype. The total cost of the parts is $44.46 per board.
+A [[https://github.com/noahterickson/DigitalDash/blob/master/Hardware/FinalDesign/PrototypeBOM.xlsx][bill of materials]] has been put together for the Arduino Due prototype. The total cost of the parts is $44.46 per board.
 
 
 
