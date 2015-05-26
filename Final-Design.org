@@ -6,7 +6,11 @@ In order to reduce the size of the overall digital dash the development team has
 
 [[https://github.com/noahterickson/DigitalDash/blob/master/images/Board_PICS/Bottom.png]]
 
+
 ** Bill of Materials
+
+A [[https://github.com/noahterickson/DigitalDash/blob/master/Hardware/FinalDesign/PrototypeBOM.xlsx][bill of materials]] has been put together for the printed circuit board. The total cost of the parts is $44.46 per board.
+
 
 
 ** Enclosure
