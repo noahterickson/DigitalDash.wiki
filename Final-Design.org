@@ -6,6 +6,9 @@ In order to reduce the size of the overall digital dash the development team has
 
 [[https://github.com/noahterickson/DigitalDash/blob/master/images/Board_PICS/Bottom.png]]
 
+** Bill of Materials
+
+
 ** Enclosure
 
 The enclosure has been laser cut out of acrylic in the electronics prototyping lab of Portland State University. The acrylic used was 1/4" for the first layer and 1/8" on the second layer with a bamboo bezel for some added flair. Thick acrylic was used to improve rigidity, robustness and to increase water resistivity.
