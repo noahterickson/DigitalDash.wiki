@@ -3,3 +3,6 @@ Plug in CAN high and low to channel one and channel two. We used an external Deu
 
 * Install Screen
 Create an enclosure and mount it to the dashboard of the vehicle. We utilized Portland State's electronics prototyping lab to create an acrylic enclosure to house the parts and mount it in the dash of the vehicle.
+The enclosure we came up with was created out of acrylic with a bamboo bezel for added flair.
+
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/Enclosure/enclosure.jpg]]
