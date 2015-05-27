@@ -1,5 +1,13 @@
-* CAN
-Plug in CAN high and low to channel one and channel two. We used an external Deutsch connector to do this.
+** Digital Dash Pinout
+*** 8-Pin Deutsch
+1. GND
+2. 5V 
+3. RMS_CAN_LO
+4. RMS_CAN_HI
+5. BMS_CAN_LO
+6. BMS_CAN_HI
+7. IMD_ERR (to VCU DOUT7, PIN 18)
+8. NC
 
 * Install Screen
 Create an enclosure and mount it to the dashboard of the vehicle. We utilized Portland State's electronics prototyping lab to create an acrylic enclosure to house the parts and mount it in the dash of the vehicle.
