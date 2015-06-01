@@ -1,3 +1,11 @@
+* The GUI
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/GUI/mainGUI.png]]
+
+
+* Installing the GUI
+
+Navigate to the "software/DIGITAL_DASH_GUI" directory and open the "updated_dash.4DGenie" file with the 4D Systems ViSi-Genie IDE. Connect the screen programmer to the screen and upload the code. Move the "updated_dash.ImgData" folder onto the microSD card of the screen and install.
+
 * GUI Creation
 
 4D Systems has an IDE called "ViSi-Genie" specifically for quickly creating GUIs. We recommend you create a custom GUI to suit the needs of the vehicle. ViSi-Genie GUI's can be stored on a microSD card that connects to the screen. The screen unit can be programmed with ViSi-Genie to use the files stores on the microSD card.
