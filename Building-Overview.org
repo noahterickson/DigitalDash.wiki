@@ -6,8 +6,8 @@ The digital dash has only a few functional blocks which makes assembly quite sim
 
 ** Materials Needed
 
-+ Arduino Due (or ATSAM3X equipped custom board)
-+ Two CAN Transceivers on a breadboard or a custom PCB
++ Custom PCB (Or Arduino Due with CAN transceivers) [[https://github.com/noahterickson/DigitalDash/blob/master/Hardware/FinalDesign/PrototypeBOM.xlsx][Bill of Materials]]
+Two CAN Transceivers on a breadboard or a custom PCB
 + 4D Systems Screen
 + Electric Vehicle
 
