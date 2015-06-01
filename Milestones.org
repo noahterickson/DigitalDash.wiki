@@ -1,5 +1,5 @@
 ** Arduino Picks up RMS Data
-+ 2/??/2015
++ 2/01/2015
 We are still having trouble picking up BMS data from the CAN bus.
 
 ** Screen Displays RMS Data
