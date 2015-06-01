@@ -1,5 +1,5 @@
 * The GUI
-[[https://github.com/noahterickson/DigitalDash/blob/master/images/GUI/mainGUI.png]]
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/GUI/MainGUI.png]]
 
 
 * Installing the GUI
