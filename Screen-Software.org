@@ -1,6 +1,7 @@
 * The GUI
 [[https://github.com/noahterickson/DigitalDash/blob/master/images/GUI/MainGUI.png]]
 
+The 4D Systems screen that the development team used has touchscreen capability. When a system error occurs on the car the digital dashboard will update the screen by changing the indicator light from green to red. Clicking on the indicator lights (the BMS and RMS icons) will navigate to a system subscreen where message specific data can be gathered.
 
 * Installing the GUI
 
