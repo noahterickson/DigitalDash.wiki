@@ -7,7 +7,8 @@ The digital dash has only a few functional blocks which makes assembly quite sim
 ** Materials Needed
 
 + Custom PCB (Or Arduino Due with CAN transceivers) [[https://github.com/noahterickson/DigitalDash/blob/master/Hardware/FinalDesign/PrototypeBOM.xlsx][Bill of Materials]]
-Two CAN Transceivers on a breadboard or a custom PCB
 + 4D Systems Screen
++ Standard electronics lab equipment for troubleshooting problems with the board
++ An enclosure for the dashboard, we recommend laser cut acrylic
 + Electric Vehicle
 
