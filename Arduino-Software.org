@@ -13,8 +13,9 @@ Once you have a copy of the repository navigate to the "software/DIGITAL_DASH" d
 
 There are several sub-directories in the main software directory, each with a specific purpose.
 
-+ (*Demo_sender_2) - This directory is for the development groups demonstration unit for the Capstone poster session. The file "demo_sender_2.ino" is intended to be uploaded on an Arduino Due and takes analog inputs and transmits those onto a CAN bus.
++ Demo_sender_2 - This directory is for the development groups demonstration unit for the Capstone poster session. The file "demo_sender_2.ino" is intended to be uploaded on an Arduino Due and takes analog inputs and transmits those onto a CAN bus.
 
++ DIGITAL_DASH - This directory is home to the main software that is intended for upload onto the custom PCB. In this directory there are a few .cpp, .h and one .ino file. Open the "DIGITAL_DASH.ino" with the Arduino IDE and the C++ files should also open up in the Arduino IDE.
 
 * Changing CAN messages
 
