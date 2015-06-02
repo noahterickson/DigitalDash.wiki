@@ -1,19 +1,21 @@
-* Custom Board
+* Custom Printed Circuit Board
 
-We created a custom Arduino Due for the digital dash for the following purposes:
+We created a custom printed circuit board for the digital dashboard for the following purposes:
 + Cut down on total size of the unit
 + A pin header that plugs directly into the screen for a wireless connection
-+ Integrate the CAN transceiver board into the custom Arduino Due
++ Integrate the CAN transceivers 
 
-You can find the schematic and board layout that we developed in EagleCAD in the "Hardware/Final Design" directory,  [[https://github.com/noahterickson/DigitalDash/tree/master/Hardware/FinalDesign][or here.]] Feel free to send this board out to a PCB manufacturer, we chose OSH Park located in Lake Oswego, OR.
+You can find the schematic and board layout that we developed in EagleCAD in the "Hardware/Final Design" directory,  [[https://github.com/noahterickson/DigitalDash/tree/master/Hardware/FinalDesign][or here.]] Feel free to send this board out to your favorite PCB manufacturer. We had this printed at OSH Park located in Lake Oswego, Oregon. We made a handy [[https://github.com/noahterickson/DigitalDash/blob/master/Hardware/FinalDesign/PrototypeBOM.xlsx][bill of materials]] for the necessary parts to populate one board. Note the bill of materials is also found in the same directory as the custom board. The parts and board cost per unit is roughly $60. If you add the screen and the enclosure the total cost per unit is just shy of $200.
 
-If you get a custom PCB made, we made a handy [[https://github.com/noahterickson/DigitalDash/blob/master/Hardware/FinalDesign/PrototypeBOM.xlsx][bill of materials.]] Note the bill of materials is also found in the same directory as the custom board.
+Assembling the custom Arduino Due can be a bit of a hassle. We recommend the use of a component pad stencil and the use of solder paste. This can be done with EagleCAD, a laser cutter and parchment paper. When you have a nice layer of solder paste throw the board in the reflow oven.
 
-The custom board and parts may set you back around $60.00. You can decide for yourself if you want to spend the extra $10 over the Arduino Due to get a smaller unit size, direct plug pin header and the integrated CAN transceiver.
+* Printed Circuit Board Schematic
 
-Assembling the custom Arduino Due can be a bit of a hassle. We recommend the use of a component pad stencil and the use of solder paste. When you have a nice layer of solder paste throw the board in the reflow oven.
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/Enclosure/schematic.tiff]]
 
 Also note that the first revision of the board has a few mod wires and the Rx and Tx lines going to the screen module backwards. A second revision is to be added which will fix these issues as well as address the programming circuit.
+
+
 
 * Arduino Due
 
