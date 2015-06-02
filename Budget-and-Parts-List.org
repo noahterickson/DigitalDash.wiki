@@ -9,5 +9,5 @@ The budget for this project is $500.
 |[[http://www.4dsystems.com.au/product/uLCD_35DT/][4D Systems Display]]|$89|
 |Polarizing Shield|$10|
 |Deutsch Connectors|$25|
-|Enclosure|$50|
+|Enclosure|$8|
 |Total|$250|
