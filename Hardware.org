@@ -13,9 +13,15 @@ Assembling the custom Arduino Due can be a bit of a hassle. We recommend the use
 
 [[https://github.com/noahterickson/DigitalDash/blob/master/images/Diagrams/schematic.jpg]]
 
-Also note that the first revision of the board has a few mod wires and the Rx and Tx lines going to the screen module backwards. A second revision is to be added which will fix these issues as well as address the programming circuit.
+Note that the first revision of the board has a few mod wires and the Rx and Tx lines going to the screen module backwards. A second revision is to be added which will fix these issues as well as address the programming circuit.
 
-
+The schematic is sectioned into functional blocks. A brief description of each block is as follows:
++ Headers - This block contains the pinouts needed to mate with the LCD screen.
++ Transceivers - This block contains the necessary resistances and ICs needed for the CAN transceivers for the ATSAM3X to read CAN messages.
++ Bypass Caps - A bank of bypass capacitors.
++ Power Supplies - This block contains the components needed to drive the MC33269ST Voltage Regulator.
++ ATMEGA16 - This block contains the ATMEGA16u2 microcontroller that assists programming the ATSAM3X.
++ ATSAM3X -  This block houses the main functionality of the digital dashboard. 
 
 * Arduino Due
 
