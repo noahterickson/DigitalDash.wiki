@@ -7,7 +7,7 @@ The budget for this project is $500.
 |[[https://oshpark.com/][Custom PCB]]|~$25|
 |PCB Components|~$10|
 |[[http://www.4dsystems.com.au/product/uLCD_35DT/][4D Systems Display]]|$89|
-|Polarizing Shield|$10|
+|Polarizing Shield|$7|
 |Deutsch Connectors|$25|
 |Enclosure|$8|
-|Total|$208|
+|Total|$205|
