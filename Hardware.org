@@ -11,7 +11,7 @@ Assembling the custom Arduino Due can be a bit of a hassle. We recommend the use
 
 * Printed Circuit Board Schematic
 
-[[https://github.com/noahterickson/DigitalDash/blob/master/images/diagrams/schematic.jpg]]
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/Diagrams/schematic.jpg]]
 
 Also note that the first revision of the board has a few mod wires and the Rx and Tx lines going to the screen module backwards. A second revision is to be added which will fix these issues as well as address the programming circuit.
 
