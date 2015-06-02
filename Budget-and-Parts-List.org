@@ -10,4 +10,4 @@ The budget for this project is $500.
 |Polarizing Shield|$~7|
 |Deutsch Connectors|$25|
 |Enclosure|$10|
-|Total|$205|
+|Total|$206|
