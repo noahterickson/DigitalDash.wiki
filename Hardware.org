@@ -27,4 +27,4 @@ The schematic is sectioned into functional blocks. A brief description of each b
 
 * Arduino Due
 
-If a custom printed circuit board does not suit your needs you can substitute an Arduino Due. Please note that if this is done you will still need to come up with an implementation for the CAN transceivers. We have a [[https://github.com/noahterickson/DigitalDash/tree/master/Hardware/ArduinoPrototype][transceiver board]] that is small and has a few components. Use this schematic to see how to wire the components up.
+If a custom printed circuit board does not suit your needs you can substitute an Arduino Due. Please note that if this is done you will still need to come up with an implementation for the CAN transceivers. We have a [[https://github.com/noahterickson/DigitalDash/tree/master/Hardware/ArduinoPrototype][transceiver board]] that is small and has a few components. Use this schematic to see how to wire the components to the Arduino Due.
