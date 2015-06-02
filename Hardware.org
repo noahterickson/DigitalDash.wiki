@@ -15,6 +15,8 @@ Assembling the custom Arduino Due can be a bit of a hassle. We recommend the use
 
 Note that the first revision of the board has a few mod wires and the Rx and Tx lines going to the screen module backwards. A second revision is to be added which will fix these issues as well as address the programming circuit.
 
+The ATMEGA16 and ATSAM3X blocks were taken from the schematics for the Arduino Due.
+
 The schematic is sectioned into functional blocks. A brief description of each block is as follows:
 + Headers - This block contains the pinouts needed to mate with the LCD screen.
 + Transceivers - This block contains the necessary resistances and ICs needed for the CAN transceivers for the ATSAM3X to read CAN messages.
@@ -25,4 +27,4 @@ The schematic is sectioned into functional blocks. A brief description of each b
 
 * Arduino Due
 
-If you would like to bypass the added complexity of using a custom (and cooler) mainboard an Arduino Due may be substituted.
+If a custom printed circuit board does not suit your needs you can substitute an Arduino Due. Please note that if this is done you will still need to come up with an implementation for the CAN transceivers. We have a [[https://github.com/noahterickson/DigitalDash/tree/master/Hardware/ArduinoPrototype][transceiver board]] that is small and has a few components. Use this schematic to see how to wire the components up.
