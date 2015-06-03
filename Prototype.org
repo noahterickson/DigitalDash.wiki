@@ -20,4 +20,4 @@ The building process of the electric vehicle is running behind and the track day
 
 The development team needed a way to demonstrate that the digital dash works without installing it to the electric vehicle. To accomplish this we created a demonstration unit. The demonstration unit takes user input in the form of potentiometers and switches to emulate the electric vehicle behavior. These inputs are read by the electric vehicles eVCU (off-board the car) and converted to CAN messages and sent to the digital dash.
 
-[[https://github.com/noahterickson/DigitalDash/blob/master/images/demoUnit.jpg]]
+[[https://github.com/noahterickson/DigitalDash/blob/master/images/demoUnit.JPG]
